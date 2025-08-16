@@ -35,6 +35,10 @@ wp-config.php
 # htaccess
 /.htaccess
 
+/**/build
+
+**/.DS_store
+
 # All plugins
 #
 # Note: If you wish to whitelist plugins,

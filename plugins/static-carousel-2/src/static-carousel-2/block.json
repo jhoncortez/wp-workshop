@@ -1,0 +1,47 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "jonny/static-carousel-2",
+	"allowedBlocks": ["jonny/static-carousel-2-item"],
+	"version": "0.1.0",
+	"title": "Static Carousel 2",
+	"category": "widgets",
+	"icon": "smiley",
+	"description": "Static Carousel 2",
+	"example": {},
+	"supports": {
+		"html": false
+	},
+	"attributes": {
+		"autoplay": {
+			"type": "boolean",
+			"default": false
+		},
+		"slidesToShow": {
+			"type": "number",
+			"default": 6
+		},
+		"infiniteLoop": {
+			"type": "boolean",
+			"default": true
+		},
+		"populateFromPosts": {
+			"type": "boolean",
+			"default": false
+		},
+		"maxPosts": {
+			"type": "number",
+			"default": 10
+		},
+		"postType": {
+			"type": "string",
+			"default": "post"
+		}
+		
+	},
+	"textdomain": "static-carousel-2",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js"
+}

@@ -1,0 +1,18 @@
+/**
+ * The following styles get applied inside the editor only.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+ $max-blocks: 5;
+.wp-block-jonny-static-carousel-2 {
+	border: 1px dotted #f00;
+
+
+}
+// .limit-exceeded .wp-block {
+// 	display: none;
+// }
+
+// .limit-exceeded .wp-block:nth-child(-n+var(--max-blocks)) { /* 5 = your MAX_BLOCKS */
+// 	display: block;
+// }

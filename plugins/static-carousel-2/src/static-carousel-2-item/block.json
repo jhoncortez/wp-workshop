@@ -1,0 +1,38 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "jonny/static-carousel-2-item",
+	"parent": ["jonny/static-carousel-2"] ,
+	"version": "0.1.0",
+	"title": "Static Carousel 2 Item",
+	"category": "widgets",
+	"icon": "smiley",
+	"description": "Item for Static Carousel 2",
+	"example": {},
+	"supports": {
+		"html": false
+	},
+	"attributes": {
+		"image": {
+			"type": "string",
+			"default": ""
+		},
+		"title": {
+			"type": "string",
+			"default": "Title here"
+		},
+		"description": {
+			"type": "string",
+			"default": "Description here"
+		},
+		"link": {
+			"type": "string",
+			"default": "#"
+		}
+	},
+	"textdomain": "static-carousel-2-item",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js"
+}

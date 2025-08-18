@@ -22,11 +22,11 @@ export default function save(
 ) {
 	const {
 		autoplay,
-		// slidesToShow,
+		slidesToShow,
 		infiniteLoop,
 	} = attributes
 	return (
-		<div { ...useBlockProps.save() } data-autoplay={autoplay} data-infinite-loop={infiniteLoop}>
+		<div { ...useBlockProps.save() } data-autoplay={autoplay} data-infinite-loop={infiniteLoop} data-slides-to-show={slidesToShow}>
 			{/* autoplay={ autoplay },
 			slidesToShow={ slidesToShow },
 			infiniteLoop={ infiniteLoop }, */}

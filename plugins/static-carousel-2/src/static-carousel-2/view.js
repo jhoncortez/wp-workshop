@@ -36,8 +36,10 @@ document.addEventListener('DOMContentLoaded', () => {
     carousels.forEach((carousel) => {
         const autoplay = carousel.parentElement.dataset.autoplay === 'true';
         const infiniteLoop = carousel.parentElement.dataset.infiniteLoop === 'true';
+        const slidesToShow = carousel.parentElement.dataset.slidesToShow;
 
         new Swiper(carousel, {
+            // slidesPerView: slidesToShow,
             loop: infiniteLoop,
             autoplay: autoplay ? { delay: 3000 } : false,
             navigation: {

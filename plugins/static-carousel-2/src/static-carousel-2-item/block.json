@@ -10,7 +10,8 @@
 	"description": "Item for Static Carousel 2",
 	"example": {},
 	"supports": {
-		"html": false
+		"html": false,
+		"inserter": false
 	},
 	"attributes": {
 		"image": {

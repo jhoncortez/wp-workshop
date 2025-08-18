@@ -138,7 +138,7 @@ export default function Edit({attributes, setAttributes, clientId}) {
 
 				<ToolbarGroup>
 					<ToolbarButton 
-					icon="editor-insert-more" 
+					icon="update" 
 					label="Populate From Posts" 
 					onClick={ fetchAndPopulate }
 					disabled={ isLoading }

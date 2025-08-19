@@ -1,0 +1,37 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "jonny/dynamic-carousel",
+	"version": "0.1.0",
+	"title": "Dynamic Carousel",
+	"category": "widgets",
+	"icon": "smiley",
+	"description": "Dynamic Carousel",
+	"example": {},
+	"allowedBlocks": [
+		"jonny/dynamic-carousel-item"
+	],
+	"supports": {
+		"html": false
+	},
+	"attributes": {
+		"slidesToShow": {
+			"type": "number",
+			"default": 3
+		},
+		"autoplay": {
+			"type": "boolean",
+			"default": false
+		},
+		"infiniteLoop": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"textdomain": "dynamic-carousel",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

@@ -1,0 +1,42 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "jonny/post-carousel-item",
+	"version": "0.1.0",
+	"title": "Post Carousel Item",
+	"category": "widgets",
+	"icon": "smiley",
+	"description": "Item for Post Carousel",
+	"example": {},
+	"supports": {
+		"html": false
+	},
+	"parent": ["jonny/posts-carousel"],
+	"attributes":{
+		"image": {
+			"type": "object",
+			"default": {
+				"title": "Image",
+				"filename": "image",
+				"url": ""
+			}
+		},
+		"imageUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"title": {
+			"type": "string",
+			"default": "Ttle Here"
+		},
+		"description": {
+			"type": "string",
+			"default": "Description Here"
+		}
+	},
+	"textdomain": "post-carousel-item",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js"
+}
